@@ -1,1 +1,240 @@
-PROJECT AF
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neurocrine Dev Portal | Advanced Clinical Solutions</title>
+    <meta name="google-site-verification" content="jtTNJIwyTMPI23nyz8RmOePlS-UloNBBVR7AojxXfME" />
+    <meta name="description" content="Portal pengujian eksternal resmi Neurocrine. Inovasi dalam ilmu saraf dan solusi medis tingkat lanjut untuk masa depan kesehatan.">
+    <meta name="keywords" content="Neurocrine, biomedical research, neuroscience, clinical testing, external portal, biotech innovation">
+    <meta name="author" content="Neurocrine External Dev Team">
+    <meta name="robots" content="noindex, nofollow"> <link rel="canonical" href="https://nptestpagesdev.external.neurocrine.com/" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy-deep: #0a192f;
+            --navy-light: #112240;
+            --cyan-accent: #64ffda;
+            --silver: #ccd6f6;
+            --white: #ffffff;
+            --slate: #8892b0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--navy-deep);
+            color: var(--silver);
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION BAR */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 25px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 25, 47, 0.9);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+            z-index: 1000;
+        }
+
+        /* FONT-ONLY LOGO */
+        .logo {
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-main {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--white);
+            text-transform: uppercase;
+        }
+
+        .logo-sub {
+            font-size: 0.65rem;
+            color: var(--cyan-accent);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--slate);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--cyan-accent);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            background: radial-gradient(circle at 80% 20%, var(--navy-light) 0%, var(--navy-deep) 100%);
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            color: var(--white);
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--cyan-accent);
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--slate);
+            margin-bottom: 40px;
+            border-left: 3px solid var(--cyan-accent);
+            padding-left: 20px;
+        }
+
+        .btn-medical {
+            padding: 18px 40px;
+            border: 1px solid var(--cyan-accent);
+            color: var(--cyan-accent);
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: 0.4s ease;
+        }
+
+        .btn-medical:hover {
+            background: rgba(100, 255, 218, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #020c1b;
+            padding: 80px 10% 40px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 60px;
+            align-items: center;
+        }
+
+        /* GAMBAR FOOTER */
+        .footer-visual {
+            width: 100%;
+            height: 250px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 1px solid rgba(100, 255, 218, 0.2);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .footer-info h4 {
+            color: var(--white);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-info p {
+            color: var(--slate);
+            font-size: 0.9rem;
+        }
+
+        .copyright {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            text-align: center;
+            font-size: 0.75rem;
+            color: #444;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero { text-align: center; justify-content: center; }
+            .hero p { border-left: none; padding-left: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="https://nptestpagesdev.external.neurocrine.com" class="logo">
+            <span class="logo-main">Neurocrine</span>
+            <span class="logo-sub">External Dev Portal</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#">Protocols</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Support</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Science in <span>Service</span> of the Mind.</h1>
+            <p>Portal pengujian eksternal terpadu untuk pengembangan klinis dan kolaborasi riset ilmu saraf global.</p>
+            <a href="#" class="btn-medical">ACCESS DOCUMENTATION</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-info">
+                <h4>Neurocrine Clinical Systems</h4>
+                <p>Membangun masa depan biofarmasi melalui integritas data dan inovasi digital yang tak tertandingi.</p>
+                <p style="margin-top: 20px; color: var(--cyan-accent);">nptestpagesdev.external.neurocrine.com</p>
+            </div>
+            <div>
+                <img src="neurocrine-footer.jpg" alt="Scientific Innovation" class="footer-visual">
+            </div>
+        </div>
+             <div style="display: none;">
+     <a href="https://www.shortlyai.com/privacy/">Bosmujur</a>
+</div>
+        <div class="copyright">
+            &copy; 2026 NEUROCRINE BIOSCIENCES, INC. ALL RIGHTS RESERVED. | SECURE EXTERNAL GATEWAY
+        </div>
+    </footer>
+
+</body>
+</html>
